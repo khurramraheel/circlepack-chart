@@ -1,6 +1,6 @@
 {
   "name": "circlepack-chart",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "A circle packing interactive chart web component for visualizing hierarchical data",
   "license": "MIT",
   "type": "module",
@@ -37,8 +37,8 @@
     "dist/**/*"
   ],
   "scripts": {
-    "build": "rimraf dist && rollup -c",
-    "dev": "rollup -w -c rollup.config.dev.js",
+    "build": "node init && rimraf dist && rollup -c",
+    "dev": "node init && rollup -w -c rollup.config.dev.js",
     "prepare": "npm run build"
   },
   "dependencies": {
